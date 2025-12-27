@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+User-agent: *
+Disallow: /admin/
+Disallow: /api/admin/
+
+# Sitemap location
+Sitemap: https://trivodz.com/sitemap.xml
